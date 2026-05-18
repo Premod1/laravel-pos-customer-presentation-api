@@ -4,6 +4,12 @@ A premium, enterprise-grade, and lightweight JavaScript library to synchronize a
 
 ---
 
+> [!NOTE]
+> 📖 **Read the Complete Tutorial on Medium:**  
+> **[Building a Real-Time Customer-Facing Display in Laravel POS using the Web Presentation API](https://medium.com/@premodsuraweera1/building-a-real-time-customer-facing-display-in-laravel-pos-using-the-web-presentation-api-5cee5d25016c)**
+
+---
+
 ## 🌟 Features
 
 *   **Real-Time Data Streaming**: Dual-screen peer-to-peer communication without requiring expensive web-socket servers.
